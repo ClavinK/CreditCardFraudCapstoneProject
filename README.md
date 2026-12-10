@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/card_fraud_banner.png" alt="Faculty Research Search Engine banner" width="100%">
+<img src="docs/card_fraud_banner.png" alt="Credit Card Fraud Detection banner" width="100%">
 
 # Credit Card Fraud Detection
 
